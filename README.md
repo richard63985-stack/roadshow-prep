@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **本仓库已合并归档。** 后续维护与更新已统一迁移至总仓库：[ai-research-guides / skills/roadshow-prep](https://github.com/richard63985-stack/ai-research-guides/tree/main/skills/roadshow-prep)
+
 # Roadshow Prep · 路演问答与模拟演练
 
 面向二级市场研究员的路演准备 Skill：先读研究材料、联网研究当前背景，再模拟基金经理围绕影响投资判断的核心议题交流。
